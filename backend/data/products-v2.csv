@@ -1,0 +1,51 @@
+product_id,name,category,price,stock_qty,color,tags,description
+P101,StrideRunner Mesh Running Shoes,Footwear,3200,45,Black,"running, breathable, lightweight, gym",Lightweight mesh running shoes with cushioned EVA midsoles designed for daily road workouts.
+P102,StrideRunner Mesh Running Shoes,Footwear,3200,0,Navy Blue,"running, breathable, lightweight, gym",Lightweight mesh running shoes with cushioned EVA midsoles designed for daily road workouts.
+P103,StrideRunner Pro Carbon Running Shoes,Footwear,7800,14,Neon Orange,"running, marathon, carbon-plate, pro",High-performance marathon running shoes featuring a responsive carbon-fiber plate and ultra-light foam.
+P104,UrbanWalk Classic Leather Sneakers,Footwear,4500,32,White,"sneakers, leather, casual, everyday",Minimalist full-grain leather sneakers with padded collars for all-day casual comfort.
+P105,UrbanWalk Classic Leather Sneakers,Footwear,4500,3,Tan,"sneakers, leather, casual, everyday",Minimalist full-grain leather sneakers with padded collars for all-day casual comfort.
+P106,MonsoonGrip Waterproof Trekking Boots,Footwear,6200,19,Olive Green,"boots, waterproof, hiking, outdoor",Ankle-high waterproof hiking boots equipped with deep rubber lugs for slippery monsoon trails.
+P107,BreezeSlide Cushioned Recovery Sandals,Footwear,1250,60,Charcoal,"sandals, slides, recovery, summer",Soft contoured foam recovery slides built to relieve foot fatigue after long walks.
+P108,BreezeSlide Cushioned Recovery Sandals,Footwear,1250,0,Beige,"sandals, slides, recovery, summer",Soft contoured foam recovery slides built to relieve foot fatigue after long walks.
+P109,ElegancePoint Block Heel Loafers,Footwear,3800,22,Burgundy,"loafers, formal, office, heels",Polished faux-leather block heel loafers offering steady support for office and evening wear.
+P110,SonicPods Lite Wireless Earbuds,Electronics,2400,55,White,"earbuds, bluetooth, wireless, audio",Compact true wireless earbuds delivering 24-hour total playback and clear voice calls.
+P111,SonicPods Pro ANC Earbuds,Electronics,5900,28,Matte Black,"earbuds, ANC, noise-cancelling, bluetooth",Active noise-cancelling wireless earbuds with transparency mode and sweat-resistant housing.
+P112,SonicPods Pro ANC Earbuds,Electronics,5900,2,Silver,"earbuds, ANC, noise-cancelling, bluetooth",Active noise-cancelling wireless earbuds with transparency mode and sweat-resistant housing.
+P113,PulseTrack Fit Band 3,Electronics,3100,40,Black,"fitness tracker, smartwatch, heart rate, waterproof","Slim AMOLED fitness band tracking heart rate, sleep stages, and daily step goals."
+P114,PulseTrack Ultra GPS Smartwatch,Electronics,14500,12,Titanium Gray,"smartwatch, GPS, AMOLED, sports","Rugged GPS smartwatch with dual-band navigation, offline music storage, and 12-day battery life."
+P115,VoltMax 10000mAh Slim Power Bank,Electronics,1850,70,Midnight Blue,"power bank, portable charger, USB-C, travel",Pocket-sized 10000mAh power bank supporting 22.5W fast charging for smartphones.
+P116,VoltMax 20000mAh Laptop Power Bank,Electronics,4800,0,Space Gray,"power bank, 65W, laptop charger, USB-C",High-capacity 20000mAh power bank with 65W USB-C Power Delivery capable of charging laptops.
+P117,VisionTab 11 Entertainment Tablet,Electronics,28500,9,Slate Gray,"tablet, android, 11-inch, streaming",11-inch 2K display Android tablet with quad stereo speakers and 128GB expandable storage.
+P118,ProBook 14 Ultrabook Laptop,Electronics,58500,4,Silver,"laptop, ultrabook, SSD, work, student",Lightweight 14-inch aluminum laptop powered by a modern quad-core processor and 512GB NVMe SSD.
+P119,AquaPure Double-Wall Steel Flask 750ml,Home,1100,65,Sage Green,"water bottle, insulated, stainless steel, eco",Vacuum-insulated stainless steel flask keeping beverages cold for 24 hours or hot for 12 hours.
+P120,AquaPure Double-Wall Steel Flask 750ml,Home,1100,4,Matte Black,"water bottle, insulated, stainless steel, eco",Vacuum-insulated stainless steel flask keeping beverages cold for 24 hours or hot for 12 hours.
+P121,BrewCraft Electric Gooseneck Kettle,Home,4600,18,Black,"kettle, coffee, pour-over, kitchen",Precision gooseneck electric kettle with variable temperature control for pour-over coffee and tea.
+P122,CrispMaster 4.5L Digital Air Fryer,Home,9200,15,Dark Gray,"air fryer, kitchen appliance, oil-free, cooking",4.5-liter digital air fryer with eight preset cooking modes and a nonstick dishwasher-safe basket.
+P123,CrispMaster 6.5L Family Air Fryer,Home,13800,0,Stainless Steel,"air fryer, large capacity, kitchen appliance",Extra-large 6.5-liter family air fryer featuring dual-zone heating and a viewing window.
+P124,LoomSoft 100% Cotton Bedsheet Set,Home,2600,34,Ivory,"bedsheet, cotton, bedding, queen size",Breathable 300-thread-count cotton queen bedsheet set including two matching pillowcases.
+P125,LoomSoft 100% Cotton Bedsheet Set,Home,2600,27,Pastel Blue,"bedsheet, cotton, bedding, queen size",Breathable 300-thread-count cotton queen bedsheet set including two matching pillowcases.
+P126,ZenAroma Ultrasonic Room Humidifier,Home,2900,21,White,"humidifier, diffuser, bedroom, quiet",Whisper-quiet ultrasonic cool-mist humidifier with ambient night light and auto shut-off.
+P127,HydraGlow Hyaluronic Acid Serum 30ml,Beauty,1450,50,Clear,"serum, skincare, hydrating, hyaluronic acid",Lightweight hyaluronic acid facial serum that deeply hydrates dry skin and plumps fine lines.
+P128,SunShield SPF 50+ Matte Sunscreen 50ml,Beauty,1200,62,White,"sunscreen, SPF 50, UV protection, matte",Broad-spectrum SPF 50+ PA++++ gel sunscreen leaving zero white cast on oily or combination skin.
+P129,SunShield SPF 50+ Tinted Sunscreen 50ml,Beauty,1350,0,Warm Beige,"sunscreen, tinted, SPF 50, skincare",Sheer tinted mineral-hybrid sunscreen offering SPF 50+ protection with light natural coverage.
+P130,PureCalm Green Tea Gel Cleanser 150ml,Beauty,850,48,Light Green,"cleanser, face wash, gentle, green tea",pH-balanced foaming gel cleanser enriched with green tea extract to remove dirt without stripping moisture.
+P131,VelvetTint Moisturizing Lip Balm,Beauty,450,80,Rose Pink,"lip balm, tinted, moisturizing, makeup",Nourishing shea butter lip balm delivering a sheer rose tint and lasting hydration.
+P132,VelvetTint Moisturizing Lip Balm,Beauty,450,5,Berry Red,"lip balm, tinted, moisturizing, makeup",Nourishing shea butter lip balm delivering a rich berry tint and lasting hydration.
+P133,SilkRepair Argan Hair Serum 100ml,Beauty,1600,31,Amber,"hair serum, argan oil, anti-frizz, shine",Non-greasy Moroccan argan oil hair serum that tames frizz and protects strands from heat styling.
+P134,OudMist Eau De Parfum 50ml,Beauty,3900,16,Gold,"perfume, fragrance, oud, woody",Warm woody Eau de Parfum blending floral top notes with subtle smoky oud and amber.
+P135,AirWeave Classic Cotton Crew T-Shirt,Clothing,750,90,White,"t-shirt, cotton, casual, basics",Soft combed-cotton crew neck t-shirt tailored for breathable everyday wear.
+P136,AirWeave Classic Cotton Crew T-Shirt,Clothing,750,75,Navy Blue,"t-shirt, cotton, casual, basics",Soft combed-cotton crew neck t-shirt tailored for breathable everyday wear.
+P137,AirWeave Oversized Heavyweight Tee,Clothing,1150,2,Charcoal,"t-shirt, oversized, streetwear, cotton",Relaxed drop-shoulder t-shirt crafted from 240 GSM heavyweight organic cotton.
+P138,BreezeLinen Relaxed Summer Shirt,Clothing,2200,29,Sky Blue,"shirt, linen, summer, breathable",Button-down cotton-linen blend shirt keeping you cool during humid summer days.
+P139,BreezeLinen Relaxed Summer Shirt,Clothing,2200,0,Olive,"shirt, linen, summer, breathable",Button-down cotton-linen blend shirt keeping you cool during humid summer days.
+P140,FlexDenim Slim Tapered Jeans,Clothing,2850,38,Dark Indigo,"jeans, denim, stretch, casual",Stretch-cotton slim tapered jeans engineered for comfortable movement and durability.
+P141,CloudFleece Zip-Up Hoodie,Clothing,2450,24,Heather Gray,"hoodie, fleece, winter, casual",Brushed fleece zip-up hoodie featuring ribbed cuffs and a cozy jersey-lined hood.
+P142,CloudFleece Zip-Up Hoodie,Clothing,2450,3,Black,"hoodie, fleece, winter, casual",Brushed fleece zip-up hoodie featuring ribbed cuffs and a cozy jersey-lined hood.
+P143,NomadShield 15.6-Inch Laptop Backpack,Accessories,3400,33,Black,"backpack, laptop bag, water-resistant, travel",Water-resistant commuter backpack with a padded 15.6-inch laptop sleeve and hidden anti-theft pocket.
+P144,NomadShield 15.6-Inch Laptop Backpack,Accessories,3400,0,Charcoal Gray,"backpack, laptop bag, water-resistant, travel",Water-resistant commuter backpack with a padded 15.6-inch laptop sleeve and hidden anti-theft pocket.
+P145,NomadPro 17-Inch Expandable Travel Pack,Accessories,5600,14,Navy Blue,"backpack, travel, expandable, carry-on","Expandable 35L travel backpack featuring clamshell opening, luggage strap, and USB pass-through port."
+P146,SlimVault RFID Leather Bi-Fold Wallet,Accessories,1300,42,Espresso Brown,"wallet, leather, RFID, mens",Genuine leather bi-fold wallet equipped with RFID-blocking lining and six card slots.
+P147,SlimVault RFID Leather Bi-Fold Wallet,Accessories,1300,4,Black,"wallet, leather, RFID, mens",Genuine leather bi-fold wallet equipped with RFID-blocking lining and six card slots.
+P148,SunRay Polarized Classic Sunglasses,Accessories,1750,37,Tortoiseshell,"sunglasses, polarized, UV400, eyewear",Lightweight acetate sunglasses with polarized UV400 lenses that cut harsh road glare.
+P149,MetroWeave Canvas Crossbody Sling Bag,Accessories,1400,0,Khaki,"sling bag, crossbody, everyday, canvas",Compact weather-resistant crossbody bag with quick-release buckle for daily essentials.
+P150,ChronoMinimal Analog Quartz Watch,Accessories,4200,19,Silver & Black,"watch, analog, minimalist, quartz",Stainless steel minimalist dress watch with scratch-resistant mineral glass and genuine leather strap.
