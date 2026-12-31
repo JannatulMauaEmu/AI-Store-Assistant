@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StorePro AI Shopping Dashboard</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="bg-light text-dark">
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- DESKTOP SIDEBAR -->
+        <aside class="col-lg-2 d-none d-lg-flex flex-column bg-white min-vh-100 p-3 border-end shadow-sm">
+
+            <div class="text-center mb-4">
+                <img src="images/StorePro AI Shopping Cart Logo.png"
+                     alt="StorePro AI Logo"
+                     class="img-fluid mb-2"
+                     style="max-width: 130px;">
+                <h5 class="fw-bold text-primary">StorePro AI</h5>
+                <small class="text-secondary">Smart Shopping Assistant</small>
+            </div>
+
+            <hr>
+
+            <p class="text-secondary small fw-bold">MENU</p>
+
+            <nav class="nav nav-pills flex-column gap-2">
+
+                <a href="#" class="nav-link active">
+                    <i class="fa-solid fa-gauge-high me-2"></i>
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-link text-dark">
+                    <i class="fa-solid fa-box me-2"></i>
+                    Products
+                </a>
+
+                <a href="#" class="nav-link text-dark">
+                    <i class="fa-solid fa-warehouse me-2"></i>
+                    Inventory
+                </a>
+
+                <a href="#" class="nav-link text-dark">
+                    <i class="fa-solid fa-cart-shopping me-2"></i>
+                    Orders
+                </a>
+
+                <a href="#" class="nav-link text-dark">
+                    <i class="fa-solid fa-chart-line me-2"></i>
+                    Analytics
+                </a>
+
+                <a href="#" class="nav-link text-dark">
+                    <i class="fa-solid fa-heart me-2"></i>
+                    Saved Products
+                </a>
+
+            </nav>
+
+            <div class="mt-auto pt-4">
+                <hr>
+
+                <a href="#" class="nav-link text-dark">
+                    <i class="fa-solid fa-gear me-2"></i>
+                    Settings
+                </a>
+
+                <a href="#" class="nav-link text-danger">
+                    <i class="fa-solid fa-right-from-bracket me-2"></i>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MOBILE SIDEBAR -->
+        <div class="offcanvas offcanvas-start bg-white text-dark" tabindex="-1" id="mobileSidebar">
+
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title fw-bold text-primary">StorePro AI</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="offcanvas">
+                </button>
+            </div>
+
+            <div class="offcanvas-body">
+
+                <nav class="nav nav-pills flex-column gap-2">
+
+                    <a href="#" class="nav-link active">
+                        <i class="fa-solid fa-gauge-high me-2"></i>
+                        Dashboard
+                    </a>
+
+                    <a href="#" class="nav-link text-dark">
+                        <i class="fa-solid fa-box me-2"></i>
+                        Products
+                    </a>
+
+                    <a href="#" class="nav-link text-dark">
+                        <i class="fa-solid fa-warehouse me-2"></i>
+                        Inventory
+                    </a>
+
+                    <a href="#" class="nav-link text-dark">
+                        <i class="fa-solid fa-cart-shopping me-2"></i>
+                        Orders
+                    </a>
+
+                    <a href="#" class="nav-link text-dark">
+                        <i class="fa-solid fa-chart-line me-2"></i>
+                        Analytics
+                    </a>
+
+                    <a href="#" class="nav-link text-dark">
+                        <i class="fa-solid fa-heart me-2"></i>
+                        Saved Products
+                    </a>
+
+                    <hr>
+
+                    <a href="#" class="nav-link text-dark">
+                        <i class="fa-solid fa-gear me-2"></i>
+                        Settings
+                    </a>
+
+                    <a href="#" class="nav-link text-danger">
+                        <i class="fa-solid fa-right-from-bracket me-2"></i>
+                        Logout
+                    </a>
+
+                </nav>
+
+            </div>
+        </div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="col-12 col-lg-10 px-3 px-md-4 py-4">
+
+            <!-- TOP NAVBAR -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <button class="btn btn-outline-primary d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#mobileSidebar">
+
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div>
+                        <h3 class="fw-bold mb-1">Dashboard</h3>
+                        <p class="text-secondary mb-0">
+                            Welcome back! Here's your store overview.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <button class="btn btn-white border position-relative">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            3
+                        </span>
+                    </button>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="images/ai.PNG"
+                             alt="User profile"
+                             class="rounded-circle"
+                             width="40"
+                             height="40">
+
+                        <div class="d-none d-md-block">
+                            <h6 class="mb-0 fw-bold">Admin</h6>
+                            <small class="text-secondary">Store Manager</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3 mb-4">
+
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1">Total Products</p>
+                                    <h3 class="fw-bold mb-0">1,200</h3>
+                                </div>
+
+                                <div class="bg-primary bg-opacity-10 text-primary rounded p-3">
+                                    <i class="fa-solid fa-box fs-4"></i>
+                                </div>
+                            </div>
+
+                            <small class="text-success mt-3 d-block">
+                                <i class="fa-solid fa-arrow-up"></i>
+                                12% increase
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1">Total Customers</p>
+                                    <h3 class="fw-bold mb-0">850</h3>
+                                </div>
+
+                                <div class="bg-success bg-opacity-10 text-success rounded p-3">
+                                    <i class="fa-solid fa-users fs-4"></i>
+                                </div>
+                            </div>
+
+                            <small class="text-success mt-3 d-block">
+                                <i class="fa-solid fa-arrow-up"></i>
+                                8% increase
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1">Total Orders</p>
+                                    <h3 class="fw-bold mb-0">320</h3>
+                                </div>
+
+                                <div class="bg-warning bg-opacity-10 text-warning rounded p-3">
+                                    <i class="fa-solid fa-cart-shopping fs-4"></i>
+                                </div>
+                            </div>
+
+                            <small class="text-success mt-3 d-block">
+                                <i class="fa-solid fa-arrow-up"></i>
+                                5% increase
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-secondary mb-1">Total Revenue</p>
+                                    <h3 class="fw-bold mb-0">$12,500</h3>
+                                </div>
+
+                                <div class="bg-info bg-opacity-10 text-info rounded p-3">
+                                    <i class="fa-solid fa-dollar-sign fs-4"></i>
+                                </div>
+                            </div>
+
+                            <small class="text-success mt-3 d-block">
+                                <i class="fa-solid fa-arrow-up"></i>
+                                15% increase
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH SECTION -->
+            <div class="card border-0 shadow-sm mb-4">
+
+                <div class="card-body p-4">
+
+                    <div class="mb-3">
+                        <h5 class="fw-bold mb-1">
+                            <i class="fa-solid fa-wand-magic-sparkles text-primary me-2"></i>
+                            AI Product Search
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Find products easily using our smart search.
+                        </p>
+                    </div>
+
+                    <div class="row g-3">
+
+                        <div class="col-lg-5">
+                            <label for="productSearch" class="form-label fw-semibold">
+                                Search Products
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="productSearch"
+                                   placeholder="Search products... (e.g. laptop, shoes)">
+                        </div>
+
+
+                        <div class="col-sm-4 col-lg-2">
+                            <label for="category" class="form-label fw-semibold">
+                                Category
+                            </label>
+
+                            <select class="form-select" id="category">
+                                <option value="all">All Categories</option>
+                                <option value="electronics">Electronics</option>
+                                <option value="fashion">Fashion</option>
+                                <option value="footwear">Footwear</option>
+                                <option value="accessories">Accessories</option>
+                            </select>
+                        </div>
+
+
+                        <div class="col-sm-4 col-lg-2">
+                            <label for="pricefilter" class="form-label fw-semibold">
+                                Price Range
+                            </label>
+
+                            <select class="form-select" id="pricefilter">
+                                <option value="all">All Prices</option>
+                                <option value="low">Under $50</option>
+                                <option value="medium">$50 - $100</option>
+                                <option value="high">Above $100</option>
+                            </select>
+                        </div>
+
+
+                        <div class="col-sm-4 col-lg-2">
+                            <label for="stockfilter" class="form-label fw-semibold">
+                                Availability
+                            </label>
+
+                            <select class="form-select" id="stockfilter">
+                                <option value="all">All</option>
+                                <option value="available">Available</option>
+                                <option value="unavailable">Unavailable</option>
+                                <option value="out-of-stock">Out of Stock</option>
+                            </select>
+                        </div>
+
+
+                        <div class="col-lg-1 d-flex align-items-end">
+                            <button class="btn btn-primary w-100">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PRODUCT SECTION -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <div>
+                    <h4 class="fw-bold mb-1">Popular Products</h4>
+                    <p class="text-secondary mb-0">
+                        Explore products from your store.
+                    </p>
+                </div>
+
+                <button class="btn btn-outline-primary btn-sm">
+                    View All
+                    <i class="fa-solid fa-arrow-right ms-1"></i>
+                </button>
+
+            </div>
+
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <p class="text-secondary mb-0">
+                    Showing 8 results
+                </p>
+
+                <select class="form-select form-select-sm w-auto">
+                    <option>Sort by relevance</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest First</option>
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-4 mb-4">
+
+
+                <!-- PRODUCT 1 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/omar-prestwich-jLEGurepDco-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Running shoes">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Running Shoes</h6>
+
+                            <p class="text-secondary small">
+                                Comfortable shoes for everyday use.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$75.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/haryo-setyadi-acn5ERAeSb4-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Fashion Collection</h6>
+
+                            <p class="text-secondary small">
+                                Stylish items for your daily look.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$55.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/camille-mercer-g-0NtGvKxiU-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Casual Collection</h6>
+
+                            <p class="text-secondary small">
+                                A simple and comfortable collection.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$45.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/parisa-safaei--_12be3InkQ-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">Out of Stock</span>
+
+                            <h6 class="fw-bold">Fashion Accessories</h6>
+
+                            <p class="text-secondary small">
+                                Modern accessories for everyday style.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$35.00</h5>
+
+                            <button class="btn btn-secondary btn-sm w-100 mt-2" disabled>
+                                Out of Stock
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/vicky-kumar-Z9yErBuIfLQ-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Lifestyle Product</h6>
+
+                            <p class="text-secondary small">
+                                Useful products for your lifestyle.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$60.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/sun-lingyan-_H0fjILH5Vw-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Daily Essentials</h6>
+
+                            <p class="text-secondary small">
+                                Essential products for daily use.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$40.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 7 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/tamara-bellis-HY1fq4ZtLTE-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Modern Collection</h6>
+
+                            <p class="text-secondary small">
+                                Modern products with a clean design.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$85.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 8 -->
+                <div class="col">
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="ratio ratio-4x3">
+                            <img src="images/tobias-tullius-Fg15LdqpWrs-unsplash.jpg"
+                                 class="card-img-top object-fit-cover"
+                                 alt="Product">
+                        </div>
+
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">In Stock</span>
+
+                            <h6 class="fw-bold">Premium Product</h6>
+
+                            <p class="text-secondary small">
+                                A premium choice for customers.
+                            </p>
+
+                            <h5 class="text-primary fw-bold">$95.00</h5>
+
+                            <button class="btn btn-primary btn-sm w-100 mt-2">
+                                View Product
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+            <nav aria-label="Product pagination" class="mb-5">
+
+                <ul class="pagination justify-content-center">
+
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#">Previous</a>
+                    </li>
+
+                    <li class="page-item active">
+                        <a class="page-link" href="#">1</a>
+                    </li>
+
+                    <li class="page-item">
+                        <a class="page-link" href="#">2</a>
+                    </li>
+
+                    <li class="page-item">
+                        <a class="page-link" href="#">3</a>
+                    </li>
+
+                    <li class="page-item">
+                        <a class="page-link" href="#">Next</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- AI ASSISTANT SECTION -->
+            <div class="card border-0 shadow-sm mb-4">
+
+                <div class="card-header bg-white py-3">
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <img src="images/ai.PNG"
+                             alt="AI Assistant"
+                             width="45"
+                             height="45"
+                             class="rounded-circle">
+
+                        <div>
+                            <h5 class="fw-bold mb-0">StorePro AI Assistant</h5>
+                            <small class="text-success">
+                                <i class="fa-solid fa-circle small"></i>
+                                Online
+                            </small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card-body p-4">
+
+                    <!-- AI MESSAGE -->
+                    <div class="d-flex align-items-start gap-2 mb-3">
+
+                        <img src="images/ai.PNG"
+                             alt="AI Assistant"
+                             width="35"
+                             height="35"
+                             class="rounded-circle">
+
+                        <div class="bg-light border rounded p-3">
+
+                            <p class="mb-0">
+                                Hello! Welcome to StorePro AI.
+                                How can I help you find the right product today?
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- USER MESSAGE -->
+                    <div class="d-flex justify-content-end mb-3">
+
+                        <div class="bg-primary text-white rounded p-3">
+
+                            <p class="mb-0">
+                                I'm looking for comfortable shoes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- AI RESPONSE -->
+                    <div class="d-flex align-items-start gap-2">
+
+                        <img src="images/ai.PNG"
+                             alt="AI Assistant"
+                             width="35"
+                             height="35"
+                             class="rounded-circle">
+
+                        <div class="bg-light border rounded p-3">
+
+                            <p class="mb-0">
+                                Great! I recommend checking our Running Shoes
+                                collection. They are comfortable and currently
+                                available in stock.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHAT INPUT -->
+                <div class="card-footer bg-white p-3">
+
+                    <div class="input-group">
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Ask me anything about products...">
+
+                        <button class="btn btn-primary">
+                            <i class="fa-solid fa-paper-plane me-1"></i>
+                            Send
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="text-center text-secondary py-3">
+
+                <small>
+                    &copy; 2026 StorePro AI. All rights reserved.
+                </small>
+
+            </footer>
+
+        </main>
+
+    </div>
+</div>
+
+
+<!-- Bootstrap 5 JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
