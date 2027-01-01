@@ -1,0 +1,11 @@
+﻿question,category,expected_behavior
+"Suggest comfortable running shoes for sports",Product Recommendation,Recommend relevant products
+"Find a laptop for university students",Product Recommendation,Recommend relevant products
+"Show me products under 100 dollars",Price Filter,Identify products within the budget
+"Which products are available in stock?",Inventory,Show products with available stock
+"What are your best-selling products?",Sales Analytics,Show top-selling products
+"Compare two similar products",Product Comparison,Compare product details
+"Why are you recommending this product?",Recommendation Explanation,Explain text similarity relevance
+"Suggest a cheaper alternative",Alternative Recommendation,Find a lower-priced similar product
+"Show me wireless headphones",Product Search,Find matching products
+"How many units of this product are available?",Inventory,Show stock quantity
